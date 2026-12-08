@@ -1,0 +1,16 @@
+# Grieta Sombría — archivos PWA
+
+Estos archivos preparan el juego HTML para alojarlo como una PWA.
+
+## Publicación desde el celular
+1. Extrae este ZIP en tu celular.
+2. En GitHub crea un repositorio público llamado `grieta-sombria`.
+3. En el repositorio, usa **Add file > Upload files** y sube `index.html`, `manifest.webmanifest`, `sw.js` y la carpeta `icons` con sus dos PNG.
+4. En **Settings > Pages**, elige **Deploy from a branch**, rama `main`, carpeta `/ (root)` y guarda.
+5. Espera a que GitHub Pages muestre la dirección HTTPS del sitio.
+6. Abre PWABuilder.com, pega esa dirección y elige **Package for stores > Android > Google Play**.
+
+No publiques todavía sin probar la versión alojada y revisar que todas las funciones funcionan.
+
+## Importante
+El guardado local del juego permanece en el dispositivo/navegador. El sistema de cuentas y clasificación online del HTML depende de servicios `window.claude` que no están disponibles automáticamente en una web/PWA independiente; habrá que sustituirlos por un backend propio o desactivar esas funciones antes del lanzamiento.
